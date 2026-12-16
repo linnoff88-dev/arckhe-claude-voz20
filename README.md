@@ -1,6 +1,6 @@
-# Claude Code por voz — kit grátis do INEMA
+# Claude Code por voz — kit grátis do ARCKHÉ AI
 
-[![Claude Code por voz](guia/assets/banner.jpg)](https://inematds.github.io/claude-voz20/guia/)
+[![Claude Code por voz](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-voz20/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -16,7 +16,7 @@ outro liga o ditado. Precisa só de Python 3; a conversa por voz exige um plano 
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/claude-voz20/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-claude-voz20/guia/**
 
 Para começar, cole na sua IA o pedido da seção "Na prática" do guia.
 
@@ -37,7 +37,7 @@ Para começar, cole na sua IA o pedido da seção "Na prática" do guia.
 ### Começo rápido
 
 ```bash
-git clone https://github.com/inematds/claude-voz20 && cd claude-voz20
+git clone https://github.com/linnoff88-dev/arckhe-claude-voz20 && cd claude-voz20
 python3 scripts/checar_voz.py            # o que falta nesta máquina
 python3 scripts/ativar_ditado.py --simular   # mostra o que mudaria
 python3 scripts/ativar_ditado.py         # liga o ditado (segurar Espaço para falar)
@@ -65,4 +65,4 @@ Para a conversa por voz: abra o Claude Code no app desktop ou em claude.ai/code 
 - https://code.claude.com/docs/en/voice-dictation
 - https://support.claude.com/en/articles/11101966-use-voice-mode
 
-Mais conteúdo grátis em https://inema.club · Licença MIT.
+Mais conteúdo grátis em https://arckhe · Licença MIT.

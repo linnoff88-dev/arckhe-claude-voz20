@@ -69,5 +69,5 @@ flowchart LR
 
 ## 6. Publicar
 
-Guia em `guia/` (skill `projetos-landing-guia`), README nos 3 idiomas, commit + push com autor `inematds`.
+Guia em `guia/` (skill `projetos-landing-guia`), README nos 3 idiomas, commit + push com autor `linnoff88-dev`.
 Sem agendamento: o kit não roda sozinho.
